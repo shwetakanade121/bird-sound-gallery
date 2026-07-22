@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Birds</title>
+    <script>
+        function playS(sound){
+            let audio=new Audio(sound);
+            audio.play();
+        }
+    </script>
+    <style>
+    body{
+        margin:0;
+        min-height:100vh;
+        font-family:Arial, sans-serif;
+        background: linear-gradient(135deg,#eef6ff,#dbeafe);
+    }
+    h1{
+        color:#1e3a8a;
+        margin-top:20px;
+        font-size:48px;
+    }
+
+    p{
+        color:#475569;
+        margin-bottom:20px;
+    }
+
+    img{
+        border-radius:20px;
+        box-shadow:0 10px 25px rgba(0,0,0,.15);
+    }
+
+    .container{
+        display:inline-block;
+        background:white;
+        padding:20px;
+        border-radius:20px;
+        box-shadow:0 10px 30px rgba(0,0,0,.15);
+        transition:.3s;
+    }
+
+    .container:hover{
+    transform:translateY(-4px);
+    box-shadow:0 18px 40px rgba(0,0,0,.2);
+    }
+
+    footer{
+    margin:25px;
+    color:#64748b;
+    font-size:14px;
+    }
+</style>
+</head>
+<body align="center">
+    <h1>Interactive Bird Sound Gallery</h1>
+    <p>Click on any bird to hear its natural sound.</p>
+
+    <div class="container">
+    <img src="bird.webp" usemap="#birds" height="590" width="450">
+    <map name="birds">
+        <area shape="rect" coords="0,0,106,89" onclick="playS('sparrow.mp3')">
+        <area shape="rect" coords="106,0,212,89" onclick="playS('crow.mp3')">
+        <area shape="rect" coords="212,0,318,89" onclick="playS('parrot.mp3')">
+        <area shape="rect" coords="318,0,424,89" onclick="playS('pigeon.mp3')">
+        <area shape="rect" coords="0,89,106,177" onclick="playS('hen.mp3')">
+        <area shape="rect" coords="106,89,212,177" onclick="playS('kite.wav')">
+        <area shape="rect" coords="212,89,318,177" onclick="playS('vulture.mp3')">
+        <area shape="rect" coords="318,89,424,177" onclick="playS('peacock.mp3')">
+        <area shape="rect" coords="0,177,106,266" onclick="playS('penguin.mp3')">
+        <area shape="rect" coords="106,177,212,266" onclick="playS('ostrich.wav')">
+        <area shape="rect" coords="212,177,318,266" onclick="playS('robin.mp3')">
+        <area shape="rect" coords="318,177,424,266" onclick="playS('quail.mp3')">
+        <area shape="rect" coords="0,266,106,354" onclick="playS('swan.mp3')">
+        <area shape="rect" coords="106,266,212,354" onclick="playS('duck.mp3')">
+        <area shape="rect" coords="212,266,318,354" onclick="playS('eagle.mp3')">
+        <area shape="rect" coords="318,266,424,354" onclick="playS('dove.mp3')">
+        <area shape="rect" coords="0,354,106,443" onclick="playS('owl.mp3')">
+        <area shape="rect" coords="106,354,212,443" onclick="playS('seagull.mp3')">
+        <area shape="rect" coords="212,354,318,443" onclick="playS('hawk.mp3')">
+        <area shape="rect" coords="318,354,424,443" onclick="playS('humming.wav')">
+        <area shape="rect" coords="0,443,106,531" onclick="playS('turkey.mp3')">
+        <area shape="rect" coords="106,443,212,531" onclick="playS('kingfisher.wav')">
+        <area shape="rect" coords="212,443,318,531" onclick="playS('mynah.wav')">
+        <area shape="rect" coords="318,443,424,531" onclick="playS('nightingale.mp3')">
+        <area shape="rect" coords="0,531,106,620" onclick="playS('flamingo.mp3')">
+        <area shape="rect" coords="106,531,212,620" onclick="playS('hornbill.mp3')">
+        <area shape="rect" coords="212,531,318,620" onclick="playS('crane.mp3')">
+        <area shape="rect" coords="318,531,424,620" onclick="playS('pelican.wav')">
+    </map>
+    </div>
+
+    <footer>
+Made with ❤️ using HTML, CSS & JavaScript
+</footer>
+</body>
+</html>
